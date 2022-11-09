@@ -1,3 +1,72 @@
 # WorkSpaces
-  -  Create 
-     - 
+-  Create
+    - As a logged in user, I would like to be able to create a Workspace
+    - I should be able to:
+        - Give WorkSpace a name
+        - Upload optional image
+        - Invite users to join
+- Read
+    - As a logged in user I would like to see Workspaces to join
+    - I should be able to:
+        - view all WorkSpaces
+- Update
+    - As a logged in user I woulld like to edit owned WorkSpaces
+    - I should be able to:
+        - Edit WorkSpace name
+        - Edit WorkSpace Picture
+- Delete
+    - As a logged in user I would like to delete or leave a WorkSpace
+    - I should be able to:
+        - If owned: Delete the WorkSpace
+        - If member: Leave the WorkSpace
+# Channels
+-  Create
+    - As a logged in user, I would like to be able to create a channel
+    - I should be able to:
+        - Give channel a name
+- Read
+    - As a logged in user I would like to see channels in a WorkSpace
+    - I should be able to:
+        - view all channels in a WorkSpace
+- Update
+    - As a logged in user I woulld like to edit channels
+    - I should be able to:
+        - Edit channel name
+- Delete
+    - As a logged in user I would like to delete channel
+    - I should be able to:
+        - Delete the channel
+# Messages
+-  Create
+    - As a logged in user, I would like to be able to create messages
+    - I should be able to:
+        - Create a messge within a channel
+- Read
+    - As a logged in user I would like to see all messages in a channel
+    - I should be able to:
+        - view all messages in a channel
+- Update
+    - As a logged in user I woulld like to edit owned messages
+    - I should be able to:
+        - Edit message content
+- Delete
+    - As a logged in user I would like to delete owned messages
+    - I should be able to:
+        - Delete message
+# Comments
+-  Create
+    - As a logged in user, I would like to be able to create a comment on a message
+    - I should be able to:
+        - Create comment on message
+- Read
+    - As a logged in user I would like to see all comments on a message
+    - I should be able to:
+        - view all comments on a message
+- Update
+    - As a logged in user I woulld like to edit owned comments
+    - I should be able to:
+        - Edit comment content
+- Delete
+    - As a logged in user I would like to delete an owned comment
+    - I should be able to:
+        - Delete comment
