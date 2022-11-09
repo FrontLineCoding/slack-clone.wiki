@@ -10,7 +10,7 @@
     - I should be able to:
         - view all WorkSpaces
 - Update
-    - As a logged in user I woulld like to edit owned WorkSpaces
+    - As a logged in user I would like to edit owned WorkSpaces
     - I should be able to:
         - Edit WorkSpace name
         - Edit WorkSpace Picture
@@ -29,7 +29,7 @@
     - I should be able to:
         - view all channels in a WorkSpace
 - Update
-    - As a logged in user I woulld like to edit channels
+    - As a logged in user I would like to edit channels
     - I should be able to:
         - Edit channel name
 - Delete
@@ -40,13 +40,13 @@
 -  Create
     - As a logged in user, I would like to be able to create messages
     - I should be able to:
-        - Create a messge within a channel
+        - Create a message within a channel
 - Read
     - As a logged in user I would like to see all messages in a channel
     - I should be able to:
         - view all messages in a channel
 - Update
-    - As a logged in user I woulld like to edit owned messages
+    - As a logged in user I would like to edit owned messages
     - I should be able to:
         - Edit message content
 - Delete
@@ -63,7 +63,7 @@
     - I should be able to:
         - view all comments on a message
 - Update
-    - As a logged in user I woulld like to edit owned comments
+    - As a logged in user I would like to edit owned comments
     - I should be able to:
         - Edit comment content
 - Delete
