@@ -1,0 +1,1 @@
+![Image of Database](https://raw.githubusercontent.com/FrontLineCoding/slack-clone/main/SlackDatabaseSchema.PNG)
